@@ -641,6 +641,10 @@
 
 `RMX5363`: realme C100d
 
+**realme C01 (`nairobi-a`):**
+
+`RMX5399`: realme C01
+
 ## Note series
 
 **realme Note 50 (`hulk-k`):**
@@ -756,6 +760,10 @@
 **realme P4s 5G:**
 
 `RMX5125`: realme P4s 5G
+
+**realme P4s Lite:**
+
+`RMX5398`: realme P4s Lite
 
 ## Narzo series
 

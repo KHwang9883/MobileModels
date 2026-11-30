@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-11-30
+- `realme_global_en` Add several new models.
 ### 2026-11-27
 - `vivo_global_en` Add several new models.
 ### 2026-11-25
