@@ -951,6 +951,10 @@
 
 `OPD2503`: OPPO Pad 5 5G
 
+**OPPO Pad 5 Pro (`iceland`):**
+
+`OPD2512`: OPPO Pad 5 Pro
+
 **OPPO Pad SE (`fiji`):**
 
 `OPD2419`: OPPO Pad SE Wi-Fi
@@ -960,6 +964,10 @@
 **OPPO Pad Mini (`ivy`):**
 
 `OPD2516`: OPPO Pad Mini
+
+**OPPO Pad 6 F:**
+
+`OPD2605`: OPPO Pad 6 F
 
 ## Watch/Band series
 
