@@ -165,7 +165,7 @@
 
 ## HUAWEI P/Pura Series
 
-**HUAWEI Ascend P6:**
+**HUAWEI Ascend P6 (`Edge`):**
 
 `P6-U06`: HUAWEI Ascend P6 Single SIM
 
@@ -326,6 +326,10 @@
 **HUAWEI Pura 90s Pro Max (`Sicilia`):**
 
 `SCA-LX9`: HUAWEI Pura 90s Pro Max
+
+**HUAWEI Pura X Max (`Hope`):**
+
+`HOP-LX9`: HUAWEI Pura X Max
 
 **HUAWEI P smart (`Figo`):**
 
@@ -799,7 +803,7 @@
 
 `LRT-W09`: HUAWEI MatePad 12 X 2025 Wi-Fi
 
-**HUAWEI MatePad Air 2026:**
+**HUAWEI MatePad Air 2026 (`Wooki`):**
 
 `WKI-W09`: HUAWEI MatePad Air 2026 Wi-Fi
 

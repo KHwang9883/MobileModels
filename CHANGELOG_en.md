@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-12-09
+- `huawei_global_en` Add HUAWEI Pura X Max.
 ### 2026-12-08
 - `vivo_global_en` Add several new models.
 ### 2026-12-02
