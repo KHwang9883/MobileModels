@@ -545,7 +545,7 @@
 
 `MTN-NX1` `MTN-NX3`: HONOR X9e s
 
-**HONOR X9e Pro:**
+**HONOR X9e Pro (`Borson`):**
 
 `BSN-NX1`: HONOR X9e Pro
 

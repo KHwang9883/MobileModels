@@ -758,7 +758,7 @@
 
 `ABR-AN00`: 荣耀 X70i
 
-**荣耀 X80 Pro Max:**
+**荣耀 X80 Pro Max (`Borson`):**
 
 `BSN-AN00`: 荣耀 X80 Pro Max
 
