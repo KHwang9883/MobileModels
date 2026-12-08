@@ -448,6 +448,14 @@
 
 `V2620A`: vivo S60t
 
+**vivo S70 (`PD2637`):**
+
+`V2637A`: vivo S70
+
+**vivo S70 旗舰版 (`PD2626`):**
+
+`V2626A`: vivo S70 旗舰版
+
 ## vivo Y 系列
 
 **vivo Y3 (`PD1901`):**
