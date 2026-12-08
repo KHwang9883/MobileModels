@@ -1300,17 +1300,17 @@
 
 `V2536A`: iQOO Z11 Turbo
 
-**iQOO Z11 (`PD2551`):**
+**iQOO Z11 / iQOO Z11 活力版 (`PD2551`):**
 
-`V2551A`: iQOO Z11
+`V2551A`: iQOO Z11 / iQOO Z11 活力版
 
 **iQOO Z11x (`PD2532`):**
 
 `V2532A`: iQOO Z11x
 
-**iQOO Z11i (`PD2559`):**
+**iQOO Z11i / iQOO Z11i m 版 (`PD2559`):**
 
-`V2559UA`: iQOO Z11i
+`V2559UA`: iQOO Z11i / iQOO Z11i m 版
 
 **iQOO Z11S (`PD2603`):**
 
