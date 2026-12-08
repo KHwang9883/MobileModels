@@ -323,7 +323,7 @@
 
 `LAP-AL10`: HUAWEI Mate XT 2 非凡大师
 
-**HUAWEI Mate X8:**
+**HUAWEI Mate X8 (`Skyrim`):**
 
 `SKY-AL00`: HUAWEI Mate X8
 
@@ -1125,7 +1125,7 @@
 
 `PPA-AL20`: 华为畅享 20 SE
 
-**华为畅享 20e:**
+**华为畅享 20e (`Merida`):**
 
 `MLD-AL00`: 华为畅享 20e (麒麟 710A)
 
@@ -1199,7 +1199,7 @@
 
 `CHZ-AL00`: 华为畅享 90 Pro Max
 
-**华为畅享 100 / 华为畅享 100m:**
+**华为畅享 100 / 华为畅享 100m (`JudyAL`):**
 
 `JAL-AL90`: 华为畅享 100 / 华为畅享 100m
 
@@ -1215,7 +1215,7 @@
 
 ## OSTA 星芒手机
 
-**OSTA O1 Pro:**
+**OSTA O1 Pro (`Volcano`):**
 
 `ACO-AL00`: OSTA O1 Pro
 
@@ -1439,13 +1439,13 @@
 
 `LRT-W30`: HUAWEI MatePad Air 12 英寸 2025 Wi-Fi 柔光版
 
-**HUAWEI MatePad Air:**
+**HUAWEI MatePad Air (`Wooki`):**
 
 `WKI-W00`: HUAWEI MatePad Air 12 英寸 2026 悦享款 Wi-Fi 版
 
 `WKI-W10`: HUAWEI MatePad Air 12 英寸 2026 Wi-Fi 版
 
-**HUAWEI MatePad Air Z:**
+**HUAWEI MatePad Air Z (`Austen`):**
 
 `AST-W00`: HUAWEI MatePad Air Z 12 英寸 Wi-Fi 版
 
@@ -1925,7 +1925,7 @@
 
 `FLMH-32`: HUAWEI MateBook 14 酷睿 Ultra (32GB 内存)
 
-**HUAWEI MateBook 14 鸿蒙版:**
+**HUAWEI MateBook 14 鸿蒙版 (`Monet`):**
 
 `MNTXM-24A`: HUAWEI MateBook 14 鸿蒙版 (24GB 内存)
 
