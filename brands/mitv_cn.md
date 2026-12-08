@@ -604,13 +604,21 @@
 
 **REDMI 电视 A Pro 2027:**
 
+`L55RD-AP`: REDMI 电视 A Pro 55 2027
+
 `L55RD-APD`: REDMI 电视 A Pro 55 2027 优选版
 
+`L65RD-AP`: REDMI 电视 A Pro 65 2027
+
 `L65RD-APD`: REDMI 电视 A Pro 65 2027 优选版
+
+`L75RD-AP`: REDMI 电视 A Pro 75 2027
 
 `L75RD-APD`: REDMI 电视 A Pro 75 2027 优选版
 
 `L85RD-APD`: REDMI 电视 A Pro 85 2027 优选版
+
+`L100RD-APD`: REDMI 电视 A Pro 100 2027 优选版
 
 **Redmi 智能电视 X:**
 
@@ -745,6 +753,12 @@
 `L100RC-MAXE`: REDMI 电视 MAX 100 一级能效版
 
 `L100RC-AP`: REDMI 电视 MAX 100 2026
+
+**REDMI 电视 MAX 2027:**
+
+`L85RD-AP`: REDMI 电视 MAX 85 2027
+
+`L100RD-AP`: REDMI 电视 MAX 100 2027
 
 ## REDMI 智能显示器
 
