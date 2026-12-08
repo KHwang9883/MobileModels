@@ -561,6 +561,10 @@
 
 `V2556` `V2650`: vivo Y05i
 
+**vivo Y05s (`PD2541F`):**
+
+`V2668`: vivo Y05s
+
 **vivo Y11 5G (`PD2542F`):**
 
 `V2575`: vivo Y11 5G
@@ -1071,6 +1075,10 @@
 
 `I2508`: iQOO 15R
 
+**iQOO 16s:**
+
+`I2606`: iQOO 16s
+
 **iQOO Neo6 (`PD2199F`):**
 
 `I2202`: iQOO Neo6
@@ -1195,11 +1203,13 @@
 
 `I2605`: iQOO Z11xa 5G
 
-**iQOO Z11 Lite 5G / iQOO Z11 Lite 44W 5G (`PD2542F`):**
+**iQOO Z11 Lite 44W 5G (`PD2542F`):**
 
-`I2510`: iQOO Z11 Lite 5G
+`I2510` `I2515`: iQOO Z11 Lite 44W 5G
 
-`I2515`: iQOO Z11 Lite 44W 5G
+**iQOO Z12 Lite 5G (`PD2542F`):**
+
+`I2516`: iQOO Z12 Lite 5G
 
 ## JOVI Smartphones
 
@@ -1226,6 +1236,10 @@
 **JOVI V80 (`PD2620F`):**
 
 `J2607`: JOVI V80
+
+**JOVI V80 FE:**
+
+`J2612`: JOVI V80 FE
 
 **JOVI T1 5G (`PD2512F`):**
 

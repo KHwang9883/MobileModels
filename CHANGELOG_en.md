@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-12-08
+- `vivo_global_en` Add several new models.
 ### 2026-12-02
 - `oppo_global_en` Add OPPO Pad 6 F, OPPO Pad 5 Pro.
 ### 2026-11-30
