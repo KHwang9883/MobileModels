@@ -604,6 +604,10 @@
 
 **REDMI 电视 A Pro 2027:**
 
+`L43RD-AP`: REDMI 电视 A Pro 43 2027
+
+`L50RD-AP`: REDMI 电视 A Pro 50 2027
+
 `L55RD-AP`: REDMI 电视 A Pro 55 2027
 
 `L55RD-APD`: REDMI 电视 A Pro 55 2027 优选版
