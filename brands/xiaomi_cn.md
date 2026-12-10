@@ -302,6 +302,10 @@
 
 `M025EC`: Xiaomi 17T Pro
 
+**[`Q3`] Xiaomi 18 (`venice`):**
+
+`M261DB`: Xiaomi 18
+
 **[`Q5`] Xiaomi 18 Pro (`hongkong`):**
 
 `M610BB`: Xiaomi 18 Pro

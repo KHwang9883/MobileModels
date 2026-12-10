@@ -522,6 +522,12 @@
 
 `2602EPTC0R`: Xiaomi 17T Pro 日本版 (无锁)
 
+**[`Q3`] Xiaomi 18 (`venice`):**
+
+`M261DB`: Xiaomi 18 国行版
+
+`26122PN61G`: Xiaomi 18 国际版
+
 **[`Q5`] Xiaomi 18 Pro (`hongkong`):**
 
 `M610BB`: Xiaomi 18 Pro 国行版
