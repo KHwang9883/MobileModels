@@ -519,6 +519,12 @@
 
 `M025EC`: Xiaomi 17T Pro China
 
+**[`Q3`] Xiaomi 18 (`venice`):**
+
+`26122PN61G`: Xiaomi 18 Global
+
+`M261DB`: Xiaomi 18 China
+
 **[`Q5`] Xiaomi 18 Pro (`hongkong`):**
 
 `2609BPN61G`: Xiaomi 18 Pro Global

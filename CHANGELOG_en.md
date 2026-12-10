@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-12-10
+- `xiaomi_en` Add Xiaomi 18.
 ### 2026-12-09
 - `huawei_global_en` Add HUAWEI Pura X Max.
 ### 2026-12-08
