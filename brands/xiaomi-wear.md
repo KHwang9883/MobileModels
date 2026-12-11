@@ -149,11 +149,17 @@
 
 **[`O61LTE`] Xiaomi Watch 5 (`grasslte`):**
 
-`M2505W1`: Xiaomi Watch 5 LTE
+`M2505W1`: Xiaomi Watch 5 eSIM 版
 
 **[`O61W`] Xiaomi Watch 5 (`blenny`):**
 
 `M2501W1`: Xiaomi Watch 5 国际版
+
+**Xiaomi Watch 6:**
+
+`M2609W1`: Xiaomi Watch 6 蓝牙版
+
+`M2522W1`: Xiaomi Watch 6 eSIM 版
 
 ## 小米手表（RTOS）
 
@@ -244,6 +250,12 @@
 **[`O95`] Xiaomi AI Glasses:**
 
 `M2442G1`: Xiaomi AI Glasses
+
+**Xiaomi AI Glasses Pro:**
+
+`M2557G1`: Xiaomi AI Glasses Pro 大框
+
+`M2563G1`: Xiaomi AI Glasses Pro 小框
 
 ## Redmi 手环
 
