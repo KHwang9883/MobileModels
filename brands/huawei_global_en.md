@@ -807,6 +807,10 @@
 
 `WKI-W09`: HUAWEI MatePad Air 2026 Wi-Fi
 
+**HUAWEI MatePad Air Z (`Austen`):**
+
+`AST-W09`: HUAWEI MatePad Air Z Wi-Fi
+
 **HUAWEI MatePad Pro (`Marx`):**
 
 `MRX-W09` `MRX-W29`: HUAWEI MatePad Pro 10.8 Wi-Fi
