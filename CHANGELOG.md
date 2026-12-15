@@ -1,4 +1,6 @@
 # 更新日志
+### 2026-12-16
+- `honor_cn` 新增 荣耀畅玩 90 Pro、荣耀平板 X10 Note。
 ### 2026-12-11
 - `xiaomi-wear` 新增 Xiaomi Watch 6、Xiaomi AI Glasses Pro。
 ### 2026-12-10
