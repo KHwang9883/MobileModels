@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-12-16
+- `oneplus_en` Add OnePlus Turbo 7 series, OnePlus Pad Go 2r.
 ### 2026-12-10
 - `xiaomi_en` Add Xiaomi 18.
 ### 2026-12-09

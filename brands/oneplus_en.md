@@ -403,6 +403,14 @@
 
 `PMS110`: OnePlus Ace 7 Pro China
 
+**OnePlus Turbo 7:**
+
+`PYN110`: OnePlus Turbo 7 China
+
+**OnePlus Turbo 7 Pro:**
+
+`PYP110`: OnePlus Turbo 7 Pro China
+
 **OnePlus Nord (`avicii`):**
 
 `AC2001`: OnePlus Nord India
@@ -596,6 +604,14 @@
 `OPD2513`: OnePlus Pad 3 Pro China
 
 `OPD2514`: OnePlus Pad 4 Global
+
+**OnePlus Pad Go 2r:**
+
+`OPD2607`: OnePlus Pad Go 2r Wi-Fi India
+
+`OPD2608`: OnePlus Pad Go 2r LTE India
+
+`OPD2621`: OnePlus Pad Go 2r Lite Edition India
 
 ## OnePlus Wearables
 
