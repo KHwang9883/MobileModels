@@ -404,6 +404,14 @@
 
 `PMS110`: 一加 Ace 7 Pro 国行版
 
+**一加 Turbo 7:**
+
+`PYN110`: 一加 Turbo 7 国行版
+
+**一加 Turbo 7 Pro:**
+
+`PYP110`: 一加 Turbo 7 Pro 国行版
+
 **一加 Nord (`avicii`):**
 
 `AC2001`: 一加 Nord 印度版
@@ -597,6 +605,14 @@
 `OPD2513`: 一加平板 3 Pro 国行版
 
 `OPD2514`: 一加平板 4 国际版
+
+**一加平板 Go 2r:**
+
+`OPD2607`: 一加平板 Go 2r Wi-Fi 印度版
+
+`OPD2608`: 一加平板 Go 2r LTE 印度版
+
+`OPD2621`: 一加平板 Go 2r Lite Edition 印度版
 
 ## 一加手表/手环
 
