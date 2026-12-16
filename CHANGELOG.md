@@ -1,5 +1,6 @@
 # 更新日志
 ### 2026-12-16
+- `huawei_cn` 新增 麦芒 50。
 - `honor_cn` 新增 荣耀畅玩 90 Pro、荣耀平板 X10 Note。
 - `oneplus` 新增 一加 Turbo 7 系列、一加 Pad Go 2r 印度版。
 ### 2026-12-11
