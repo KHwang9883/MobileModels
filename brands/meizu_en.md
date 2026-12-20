@@ -257,6 +257,10 @@
 
 `M582V`: MEIZU 22 (16GB+1TB)
 
+**MEIZU AI Cube (`m2518`):**
+
+`M518Q`: MEIZU AI Cube
+
 **MEIZU Lucky 08 (`m2431`):**
 
 `M431Q`: MEIZU Lucky 08
@@ -514,6 +518,10 @@
 **MEIZU Mblu 22 Pro (`m2512`):**
 
 `M512H`: MEIZU Mblu 22 Pro Global
+
+**mblu 30 (`m2621`):**
+
+`M2621Q`: mblu 30
 
 **MEIZU M3 Max (`s25`):**
 
