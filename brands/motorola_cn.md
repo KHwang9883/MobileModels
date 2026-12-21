@@ -249,3 +249,7 @@
 **moto razr 70 Ultra (`lhotse`):**
 
 `XT2655-4`: moto razr 70 Ultra
+
+**moto razr X (`makalu`):**
+
+`XT2761-5`: moto razr X
