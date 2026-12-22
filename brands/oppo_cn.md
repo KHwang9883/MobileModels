@@ -700,6 +700,10 @@
 
 `PYC110`: OPPO A7 Pro Max
 
+**OPPO A7 Ultra:**
+
+`PNC110`: OPPO A7 Ultra
+
 ## K 系列
 
 **OPPO K1:**
