@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2026-12-22
+- `xiaomi_en` Add REDMI Note 18 series, REDMI Pad 3.
 ### 2026-12-20
 - `meizu_en` Add MEIZU AI Cube, mblu 30.
 ### 2026-12-16

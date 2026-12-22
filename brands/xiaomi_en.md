@@ -1917,6 +1917,18 @@
 
 `2609FRA74T`: REDMI Note 17 Pro Max 5G Saudi Arabia
 
+**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`):**
+
+`M077CE`: REDMI Note 18 China
+
+**REDMI Note 18 Pro (`zadar`):**
+
+`M540BF`: REDMI Note 18 Pro China
+
+**[`Q16X`] REDMI Note 18 Pro Max (`canberra`):**
+
+`M841EE`: REDMI Note 18 Pro Max China
+
 **[`J7A`] Redmi 10X 5G (`atom`):**
 
 `M2004J7AC`: Redmi 10X 5G China
@@ -2407,7 +2419,7 @@
 
 `2607DPC18I`: POCO X8 India
 
-**[`Q16X`] POCO X8s (`darwin`):**
+**[`Q10C`] POCO X8s (`darwin`):**
 
 `2609CPC5FG`: POCO X8s Global
 
@@ -2852,6 +2864,14 @@
 `2604ERP4DG`: REDMI Pad 2 9.7 4G Global
 
 `2604ERP4DC`: REDMI Pad 2 SE 4G China
+
+**[`O84R`] REDMI Pad 3 (`taiko`) (`taiko_r`):**
+
+`2610FRP38G`: REDMI Pad 3 Global
+
+`2610FRP38I`: REDMI Pad 3 India
+
+`M887FA`: REDMI Pad 3 China
 
 **[`O88`] REDMI K Pad (`turner`):**
 
