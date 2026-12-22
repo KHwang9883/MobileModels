@@ -1056,7 +1056,7 @@
 
 `M077CE`: REDMI Note 18
 
-**REDMI Note 18 Pro (`zadar`):**
+**[`Q16S`] REDMI Note 18 Pro (`zadar`):**
 
 `M540BF`: REDMI Note 18 Pro
 
