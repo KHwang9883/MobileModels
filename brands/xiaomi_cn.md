@@ -1052,6 +1052,18 @@
 
 `2607DRA18C`: REDMI Note 17 Pro / REDMI Note 17 Pro 焕新版
 
+**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`):**
+
+`M077CE`: REDMI Note 18
+
+**REDMI Note 18 Pro (`zadar`):**
+
+`M540BF`: REDMI Note 18 Pro
+
+**[`Q16X`] REDMI Note 18 Pro Max (`canberra`):**
+
+`M841EE`: REDMI Note 18 Pro Max
+
 ## Redmi X 系列
 
 **[`J7A`] Redmi 10X 5G (`atom`):**
@@ -1315,6 +1327,10 @@
 **[`P85X`] REDMI Pad 2 SE 4G (`erhu`):**
 
 `2604ERP4DC`: REDMI Pad 2 SE 4G
+
+**[`O84R`] REDMI Pad 3 (`taiko`) (`taiko_r`):**
+
+`M887FA`: REDMI Pad 3
 
 **[`O88`] REDMI K Pad (`turner`):**
 

@@ -1,4 +1,6 @@
 # 更新日志
+### 2026-12-22
+- `xiaomi` 新增 REDMI Note 18 系列、REDMI Pad 3。
 ### 2026-12-21
 - `motorola` 新增 moto razr X。
 ### 2026-12-20

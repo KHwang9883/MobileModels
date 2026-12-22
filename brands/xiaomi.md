@@ -2070,6 +2070,18 @@
 
 `2609FRA74T`: REDMI Note 17 Pro Max 5G 沙特版
 
+**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`):**
+
+`M077CE`: REDMI Note 18 国行版
+
+**REDMI Note 18 Pro (`zadar`):**
+
+`M540BF`: REDMI Note 18 Pro 国行版
+
+**[`Q16X`] REDMI Note 18 Pro Max (`canberra`):**
+
+`M841EE`: REDMI Note 18 Pro Max 国行版
+
 ## Redmi X 系列
 
 **[`J7A`] Redmi 10X 5G (`atom`):**
@@ -2498,6 +2510,14 @@
 
 `2604ERP4DG`: REDMI Pad 2 9.7 4G 国际版
 
+**[`O84R`] REDMI Pad 3 (`taiko`) (`taiko_r`):**
+
+`M887FA`: REDMI Pad 3 国行版
+
+`2610FRP38G`: REDMI Pad 3 国际版
+
+`2610FRP38I`: REDMI Pad 3 印度版
+
 **[`O88`] REDMI K Pad (`turner`):**
 
 `25079RPDCC`: REDMI K Pad
@@ -2672,7 +2692,7 @@
 
 `2607DPC18I`: POCO X8 印度版
 
-**[`Q16X`] POCO X8s (`darwin`):**
+**[`Q10C`] POCO X8s (`darwin`):**
 
 `2609CPC5FG`: POCO X8s 国际版
 
