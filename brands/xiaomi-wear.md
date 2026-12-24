@@ -155,9 +155,11 @@
 
 `M2501W1`: Xiaomi Watch 5 国际版
 
-**Xiaomi Watch 6:**
+**[`Q61`] Xiaomi Watch 6 (`lingxi`):**
 
 `M2609W1`: Xiaomi Watch 6 蓝牙版
+
+**[`Q61LTE`] Xiaomi Watch 6 (`lingxilte`):**
 
 `M2522W1`: Xiaomi Watch 6 eSIM 版
 
