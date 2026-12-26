@@ -1917,7 +1917,7 @@
 
 `2609FRA74T`: REDMI Note 17 Pro Max 5G Saudi Arabia
 
-**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`):**
+**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`) (`bath`):**
 
 `M077CE`: REDMI Note 18 China
 
@@ -1925,7 +1925,7 @@
 
 `M540BF`: REDMI Note 18 Pro China
 
-**[`Q16X`] REDMI Note 18 Pro Max (`canberra`):**
+**[`Q16T`] REDMI Note 18 Pro Max (`canberra`):**
 
 `M841EE`: REDMI Note 18 Pro Max China
 

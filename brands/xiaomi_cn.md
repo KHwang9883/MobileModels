@@ -1052,7 +1052,7 @@
 
 `2607DRA18C`: REDMI Note 17 Pro / REDMI Note 17 Pro 焕新版
 
-**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`):**
+**[`P19R`] REDMI Note 18 (`mist`) (`mist_r`) (`bath`):**
 
 `M077CE`: REDMI Note 18
 
@@ -1060,7 +1060,7 @@
 
 `M540BF`: REDMI Note 18 Pro
 
-**[`Q16X`] REDMI Note 18 Pro Max (`canberra`):**
+**[`Q16T`] REDMI Note 18 Pro Max (`canberra`):**
 
 `M841EE`: REDMI Note 18 Pro Max
 
