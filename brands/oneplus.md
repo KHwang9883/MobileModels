@@ -404,11 +404,11 @@
 
 `PMS110`: 一加 Ace 7 Pro 国行版
 
-**一加 Turbo 7:**
+**一加 Turbo 7 (`warcraft`):**
 
 `PYN110`: 一加 Turbo 7 国行版
 
-**一加 Turbo 7 Pro:**
+**一加 Turbo 7 Pro (`starcraft`):**
 
 `PYP110`: 一加 Turbo 7 Pro 国行版
 
