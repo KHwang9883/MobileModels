@@ -46,15 +46,15 @@
 
 `RMX2052`: 真我 X50t 5G 电信合作版
 
-**真我 X7:**
+**真我 X7 (`athens-b`):**
 
 `RMX2176`: 真我 X7 5G
 
-**真我 X7 Pro:**
+**真我 X7 Pro (`dali`):**
 
 `RMX2121`: 真我 X7 Pro 5G
 
-**真我 X7 Pro 至尊版:**
+**真我 X7 Pro 至尊版 (`diana-b`):**
 
 `RMX3115`: 真我 X7 Pro 至尊版 5G 全网通版
 
@@ -62,7 +62,7 @@
 
 ## GT 系列
 
-**真我 GT (`cupid`):**
+**真我 GT (`cupid-b`):**
 
 `RMX2202`: 真我 GT 5G
 
@@ -74,7 +74,7 @@
 
 `RMX3366`: 真我 GT 大师探索版
 
-**真我 GT2 (`porsche`):**
+**真我 GT2 (`porsche`) (`porsche-b`):**
 
 `RMX3310`: 真我 GT2
 
@@ -82,7 +82,7 @@
 
 `RMX3300`: 真我 GT2 Pro
 
-**真我 GT2 大师探索版 (`jennie`):**
+**真我 GT2 大师探索版 (`jennie`) (`jennie-a`):**
 
 `RMX3551`: 真我 GT2 大师探索版
 
@@ -124,19 +124,19 @@
 
 ## Neo 系列
 
-**真我 GT Neo:**
+**真我 GT Neo (`cupid-a`):**
 
 `RMX3031`: 真我 GT Neo 5G
 
-**真我 GT Neo 闪速版:**
+**真我 GT Neo 闪速版 (`cupid-d`):**
 
 `RMX3350`: 真我 GT Neo 闪速版
 
-**真我 GT Neo2 (`bitra`):**
+**真我 GT Neo2 (`bitra`) (`porsche-a`):**
 
 `RMX3370`: 真我 GT Neo2 / 真我 GT Neo2 龙珠定制版
 
-**真我 GT Neo2T:**
+**真我 GT Neo2T (`cupid-e`):**
 
 `RMX3357`: 真我 GT Neo2T
 
@@ -198,7 +198,7 @@
 
 `RMX2117`: 真我 Q2 5G
 
-**真我 Q2 Pro:**
+**真我 Q2 Pro (`athens-c`):**
 
 `RMX2173`: 真我 Q2 Pro 5G
 
@@ -210,7 +210,7 @@
 
 `RMX3161`: 真我 Q3 5G
 
-**真我 Q3 Pro:**
+**真我 Q3 Pro (`cupid-c`):**
 
 `RMX2205`: 真我 Q3 Pro 5G
 
@@ -218,7 +218,7 @@
 
 `RMX3142`: 真我 Q3 Pro 狂欢版
 
-**真我 Q3i:**
+**真我 Q3i (`apollo-b`):**
 
 `RMX3042`: 真我 Q3i 5G
 
@@ -276,11 +276,11 @@
 
 `RMX3740`: 真我 11 Pro+
 
-**真我 12:**
+**真我 12 (`barley`):**
 
 `RMX3992`: 真我 12
 
-**真我 12x:**
+**真我 12x (`barley-c`):**
 
 `RMX3993`: 真我 12x
 
@@ -346,23 +346,23 @@
 
 `RMX2112`: 真我 V5 5G 运营商定制版
 
-**真我 V11:**
+**真我 V11 (`carr`):**
 
 `RMX3121`: 真我 V11 5G 全网通版
 
 `RMX3122`: 真我 V11 5G 运营商定制版
 
-**真我 V11s:**
+**真我 V11s (`carr-b`):**
 
 `RMX3125`: 真我 V11s 5G
 
-**真我 V13:**
+**真我 V13 (`apollo-b`):**
 
 `RMX3041`: 真我 V13 5G 全网通版
 
 `RMX3043`: 真我 V13 5G 运营商定制版
 
-**真我 V15:**
+**真我 V15 (`athens-d`):**
 
 `RMX3092`: 真我 V15 5G 全网通版
 
@@ -408,15 +408,15 @@
 
 `RMX3996`: 真我 V60s
 
-**真我 V60 Pro (`rado`):**
+**真我 V60 Pro (`rado-a`):**
 
 `RMX3953`: 真我 V60 Pro
 
-**真我 V70 (`rado`):**
+**真我 V70 (`rado-c`):**
 
-`RMX3946`: 真我 V70
+`RMX3946`: 真我 V70 / 真我 V70 AI版
 
-**真我 V70s (`rado`):**
+**真我 V70s (`rado-c`):**
 
 `RMX3948`: 真我 V70s
 
