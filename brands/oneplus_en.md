@@ -403,11 +403,11 @@
 
 `PMS110`: OnePlus Ace 7 Pro China
 
-**OnePlus Turbo 7:**
+**OnePlus Turbo 7 (`warcraft`):**
 
 `PYN110`: OnePlus Turbo 7 China
 
-**OnePlus Turbo 7 Pro:**
+**OnePlus Turbo 7 Pro (`starcraft`):**
 
 `PYP110`: OnePlus Turbo 7 Pro China
 

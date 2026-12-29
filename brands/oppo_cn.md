@@ -360,11 +360,11 @@
 
 `PMK110`: OPPO Reno16 Pro
 
-**OPPO Reno17:**
+**OPPO Reno17 (`digibaby-c3`):**
 
 `PYK110`: OPPO Reno17
 
-**OPPO Reno17 Pro:**
+**OPPO Reno17 Pro (`digibaby-c2`):**
 
 `PND110`: OPPO Reno17 Pro
 
@@ -374,7 +374,7 @@
 
 `PCLM10`: OPPO Reno Ace
 
-**OPPO Ace2:**
+**OPPO Ace2 (`galileo`):**
 
 `PDHM00`: OPPO Ace2
 
@@ -568,7 +568,7 @@
 
 `PFGM00`: OPPO A93s
 
-**OPPO A95:**
+**OPPO A95 (`elsa`):**
 
 `PELM00`: OPPO A95
 
@@ -700,7 +700,7 @@
 
 `PYC110`: OPPO A7 Pro Max
 
-**OPPO A7 Ultra:**
+**OPPO A7 Ultra (`eva-h5`):**
 
 `PNC110`: OPPO A7 Ultra
 
@@ -766,7 +766,7 @@
 
 `PHF110`: OPPO K11x
 
-**OPPO K12 (`benz`):**
+**OPPO K12 (`benz-k`):**
 
 `PJR110`: OPPO K12
 
@@ -774,7 +774,7 @@
 
 `PKS110`: OPPO K12 Plus
 
-**OPPO K12x (`camry`):**
+**OPPO K12x (`camry-k`):**
 
 `PJT110`: OPPO K12x
 
@@ -790,7 +790,7 @@
 
 `PKV110`: OPPO K13x
 
-**OPPO K13 Turbo (`knight`):**
+**OPPO K13 Turbo (`knight-m`):**
 
 `PLM110`: OPPO K13 Turbo
 
@@ -872,7 +872,7 @@
 
 `OPD2601`: OPPO Pad 6
 
-**OPPO Pad Air6:**
+**OPPO Pad Air6 (`nori`):**
 
 `OPD2613`: OPPO Pad Air6
 
