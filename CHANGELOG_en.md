@@ -1,4 +1,6 @@
 # CHANGELOG
+### 2027-01-02
+- `vivo_global_en` Add several new models.
 ### 2026-12-22
 - `xiaomi_en` Add REDMI Note 18 series, REDMI Pad 3.
 ### 2026-12-20

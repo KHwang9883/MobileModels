@@ -125,6 +125,10 @@
 
 `V2559`: vivo X Fold6
 
+**vivo X500 (`PD2609F`):**
+
+`V2619`: vivo X500
+
 **vivo X500 E (`PD2620F`):**
 
 `V2656`: vivo X500 E
@@ -359,7 +363,7 @@
 
 `V2648` `V2649`: vivo V80
 
-**vivo V80 FE:**
+**vivo V80 FE (`PD2574F`):**
 
 `V2624`: vivo V80 FE
 
@@ -369,7 +373,7 @@
 
 **vivo V80 Lite 5G (`PD2607F`):**
 
-`V2626` `V2655`: vivo V80 Lite 5G
+`V2626` `V2655` `V2673`: vivo V80 Lite 5G
 
 ## vivo S series
 
@@ -853,7 +857,7 @@
 
 `V2571` `V2574`: vivo Y31t 5G
 
-**vivo Y32:**
+**vivo Y32 (`PD2614F`):**
 
 `V2638` `V2641` `V2642`: vivo Y32
 
@@ -1075,7 +1079,7 @@
 
 `I2508`: iQOO 15R
 
-**iQOO 16s:**
+**iQOO 16s (`PD2626F`):**
 
 `I2606`: iQOO 16s
 
@@ -1237,7 +1241,7 @@
 
 `J2607`: JOVI V80
 
-**JOVI V80 FE:**
+**JOVI V80 FE (`PD2574F`):**
 
 `J2612`: JOVI V80 FE
 
@@ -1277,6 +1281,12 @@
 
 `V2444`: JOVI Y39 5G
 
-**JOVI Y600 Pro 5G:**
+**JOVI Y600 Pro 5G (`PD2607F`):**
 
 `J2608`: JOVI V600 Pro 5G
+
+## Tablets
+
+**vivo Pad FE (`DPD2644`):**
+
+`VP2601`: vivo Pad FE
