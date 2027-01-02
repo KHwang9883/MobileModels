@@ -373,6 +373,16 @@
 
 `CPH2859`: OPPO Reno16 F 5G / OPPO Reno16 FS 5G / OPPO Reno16c 5G
 
+`CPH2967`: OPPO Reno16 F 5G Indonesia
+
+**OPPO Reno17:**
+
+`CPH2975`: OPPO Reno17 5G
+
+**OPPO Reno17 F / OPPO Reno17c:**
+
+`CPH3013`: OPPO Reno17 F 5G / OPPO Reno17c 5G
+
 ## F series
 
 **OPPO F7:**
