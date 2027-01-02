@@ -766,6 +766,10 @@
 
 `LNA-AN00`: 荣耀 X80i
 
+**荣耀 X90 Pro Max (`OdinsonP`):**
+
+`ODN-AN60`: 荣耀 X90 Pro Max
+
 ## 荣耀 Play 系列
 
 **荣耀 V9 Play (`Jimmy`):**
@@ -890,9 +894,9 @@
 
 `MRK-AN00`: 荣耀 Play11 5G
 
-**荣耀 Play11T (`Labu`):**
+**荣耀 Play11T / 荣耀 Play11m (`Labu`):**
 
-`LAB-AN00`: 荣耀 Play11T 5G
+`LAB-AN00`: 荣耀 Play11T 5G / 荣耀 Play11m 5G
 
 **荣耀 Play11 Plus / 荣耀 Play11 Pro (`Luna`):**
 
@@ -909,6 +913,10 @@
 **荣耀 Power2 (`Saber`):**
 
 `SER-AN00`: 荣耀 Power2
+
+**荣耀 Power3 (`Krupp`):**
+
+`KRP-AN00`: 荣耀 Power3
 
 ## 荣耀 Note 系列
 
@@ -1112,9 +1120,9 @@
 
 `NIC-AN00`: 荣耀畅玩 60 5G / 荣耀畅玩 60m 5G
 
-**荣耀畅玩 60A / 荣耀畅玩 80 / 荣耀畅玩 80m (`Nala`):**
+**荣耀畅玩 60A / 荣耀畅玩 80 / 荣耀畅玩 80m / 荣耀畅玩 80A (`Nala`):**
 
-`NLA-AN00`: 荣耀畅玩 60A 5G / 荣耀畅玩 80 5G / 荣耀畅玩 80m 5G
+`NLA-AN00`: 荣耀畅玩 60A 5G / 荣耀畅玩 80 5G / 荣耀畅玩 80m 5G / 荣耀畅玩 80A 5G
 
 **荣耀畅玩 60 Plus (`Alita`):**
 
@@ -1128,9 +1136,9 @@
 
 `NLA-AL00`: 荣耀畅玩 70C
 
-**荣耀畅玩 80 Plus (`Labu`):**
+**荣耀畅玩 80 Plus / 荣耀畅玩 80A Plus (`Labu`):**
 
-`LAB-AN00`: 荣耀畅玩 80 Plus 5G
+`LAB-AN00`: 荣耀畅玩 80 Plus 5G / 荣耀畅玩 80A Plus 5G
 
 **荣耀畅玩 80 Pro (`Logan`):**
 
@@ -1304,7 +1312,7 @@
 
 **荣耀 WIN 平板 (`Hesse`):**
 
-`HES-W00`: 荣耀 WIN 平板
+`HES-W00`: 荣耀 WIN 平板 8.4 英寸 Wi-Fi 版
 
 ## 荣耀平板 X 系列 / 荣耀畅玩平板
 
@@ -1405,6 +1413,8 @@
 `ONL-W09`: 荣耀平板 X10 Mini 9.7 英寸 Wi-Fi 版
 
 **荣耀平板 X10 Note (`Helen`):**
+
+`HLN-W00`: 荣耀平板 X10 Note 7.5 英寸 Wi-Fi 版
 
 `HLN-AN00`: 荣耀平板 X10 Note 7.5 英寸 5G 版
 
@@ -1584,9 +1594,9 @@
 
 `GLO-G561`: 荣耀 MagicBook 14 Pro 2023 i5 (16GB+1TB)
 
-**荣耀 MagicBook 14 2026:**
+**荣耀 MagicBook 14 2026 / 荣耀 MagicBook 14 2027:**
 
-`BCC-N`: 荣耀 MagicBook 14 2026
+`BCC-N`: 荣耀 MagicBook 14 2026 / 荣耀 MagicBook 14 2027
 
 **荣耀 MagicBook 15 (`BohrB`):**
 
@@ -1646,9 +1656,9 @@
 
 `HYM-W76`: 荣耀 MagicBook 16 Pro 2021 R7
 
-**荣耀 MagicBook 16 2026:**
+**荣耀 MagicBook 16 2026 / 荣耀 MagicBook 16 2027:**
 
-`JGC-N`: 荣耀 MagicBook 16 2026
+`JGC-N`: 荣耀 MagicBook 16 2026 / 荣耀 MagicBook 16 2027
 
 ## 荣耀 MagicBook Pro 系列
 
@@ -1810,9 +1820,9 @@
 
 `LVD-X`: 荣耀笔记本 X14 2026 战斗版 / 荣耀笔记本 X14 Plus 2026 战斗版
 
-**荣耀笔记本 X14 锐龙版 2026 (`GodelH`):**
+**荣耀笔记本 X14 锐龙版 2026 / 荣耀笔记本 X14 锐龙版 2027 (`GodelH`):**
 
-`GDH-X`: 荣耀笔记本 X14 锐龙版 2026
+`GDH-X`: 荣耀笔记本 X14 锐龙版 2026 / 荣耀笔记本 X14 锐龙版 2027
 
 **荣耀笔记本 X14 Plus 2024 (`FermiI`):**
 
