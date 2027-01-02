@@ -411,9 +411,9 @@
 
 `M2447E1`: Xiaomi 骨传导耳机 2
 
-**[`Q74U`] Xiaomi 耳夹式耳机:**
+**[`Q74U`] Xiaomi 耳夹式耳机 / Xiaomi Clip:**
 
-`M2529E1`: Xiaomi 耳夹式耳机
+`M2529E1`: Xiaomi 耳夹式耳机 / Xiaomi Clip
 
 ## Redmi TWS
 
