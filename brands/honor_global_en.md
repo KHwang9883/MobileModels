@@ -3,7 +3,7 @@
 - Range: All international models (excluding Chinese models)
 - Codename: ✅
 
-## HONOR phones (Huawei)
+## HONOR Phones (Huawei)
 
 **HONOR 4X (`Cherry`):**
 
@@ -185,7 +185,7 @@
 
 `OXF-N29` `OXF-AN10`: HONOR View30 PRO 5G
 
-## HONOR phones (Honor)
+## HONOR Phones (Honor)
 
 **HONOR 50 (`Nottingham`):**
 
@@ -355,6 +355,10 @@
 
 `WKL-N59`: HONOR Magic9 Pro Max
 
+**HONOR Magic9 Lite (`Odinson`):**
+
+`ODN-NX1M`: HONOR Magic9 Lite
+
 **HONOR Magic9 Lite+:**
 
 `BSN-NX1M` `BSN-NX3`: HONOR Magic9 Lite+
@@ -479,6 +483,10 @@
 
 `MRK-NX1`: HONOR X7e Plus 5G
 
+**HONOR X7f s:**
+
+`MEY-LX2`: HONOR X7f s
+
 **HONOR X8 (`Tiffany`):**
 
 `TFY-LX1` `TFY-LX2` `TFY-LX3`: HONOR X8
@@ -545,6 +553,10 @@
 
 `MTN-NX1` `MTN-NX3`: HONOR X9e s
 
+**HONOR X9e (`Odinson`):**
+
+`ODN-NX1`: HONOR X9e
+
 **HONOR X9e Pro (`Borson`):**
 
 `BSN-NX1`: HONOR X9e Pro
@@ -576,6 +588,18 @@
 **HONOR Play20C (`Melody`):**
 
 `MEL-LX2` `MEL-LX3`: HONOR Play20C
+
+## HONOR CHOICE Phones
+
+**HONOR CHOICE T10:**
+
+`BLK-L03` `BLK-L09`: HONOR CHOICE T10
+
+**HONOR CHOICE T20:**
+
+`GAS-L09`: HONOR CHOICE T20
+
+## HONOR Tablets
 
 **HONOR Pad 8 (`Hendry`):**
 
@@ -666,3 +690,9 @@
 `YAG-W09`: HONOR Pad X9b Max Wi-Fi
 
 `YAG-W19`: HONOR Pad X9b Max Paperlike Edition Wi-Fi
+
+## HONOR CHOICE Tablets
+
+**HONOR CHOICE Pad 3:**
+
+`KM-TC02`: HONOR CHOICE Pad 3

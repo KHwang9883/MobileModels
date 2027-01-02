@@ -1,5 +1,6 @@
 # CHANGELOG
 ### 2027-01-02
+- `honor_global_en` Add several new models.
 - `oppo_global_en` Add OPPO Reno17 series.
 - `vivo_global_en` Add several new models.
 ### 2026-12-22
