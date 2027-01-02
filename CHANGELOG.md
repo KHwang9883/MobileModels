@@ -1,4 +1,6 @@
 # 更新日志
+### 2027-01-02
+- `vivo_cn` 新增 vivo Y700 Pro 系列、Pad6/Pad SE 2、Watch GT 2 元气版。
 ### 2026-12-22
 - `oppo_cn` 新增 OPPO A7 Ultra。
 - `xiaomi` 新增 REDMI Note 18 系列、REDMI Pad 3。

@@ -892,6 +892,14 @@
 
 `V2553A`: vivo Y600 Turbo / vivo Y600k Turbo
 
+**vivo Y700 Pro 轻享版 (`PD2574`):**
+
+`V2574A`: vivo Y700 Pro 轻享版
+
+**vivo Y700 Pro Max (`PD2631`):**
+
+`V2631A`: vivo Y700 Pro Max
+
 ## vivo T 系列
 
 **vivo T1 (`PD2115`):**
@@ -1396,6 +1404,14 @@
 
 `PA2511`: vivo Pad SE / vivo Pad SE 2s
 
+**vivo Pad SE 2 (`DPD2644`):**
+
+`PA2612`: vivo Pad SE 2
+
+**vivo Pad6 (`DPD2628`):**
+
+`PA2653`: vivo Pad6
+
 **vivo Pad6 Pro (`DPD2540`):**
 
 `PA2671`: vivo Pad6 Pro
@@ -1481,6 +1497,10 @@
 `WA2656A`: vivo WATCH 6 蓝牙版
 
 `WA2656B`: vivo WATCH 6 eSIM 版
+
+**vivo WATCH GT 2 元气版:**
+
+`WA2634C`: vivo WATCH GT 2 元气版
 
 **iQOO WATCH:**
 
